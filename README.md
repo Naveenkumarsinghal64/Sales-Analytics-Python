@@ -1,9 +1,9 @@
-Sales Data Analysis — FY 2024
+Sales Data Analysis:
 
 This project is a desktop-based sales analytics application built using Python.
 It helps in analyzing business performance using interactive charts, filters, and automated reports.
 
-Project Structure
+Project Structure:
 sales-project/
 ├── main.py → Main GUI application
 ├── data_loader.py → Data processing and analysis logic
@@ -11,14 +11,14 @@ sales-project/
 ├── sales_data.xlsx → Dataset (480 records)
 ├── requirements.txt → Required libraries
 
-Features
+Features:
 • Interactive dashboard with key business KPIs (Revenue, Profit, Margin)
 • Multiple views: Monthly, Product-wise, Region-wise, Sales Rep analysis
 • Dynamic filtering system for better data exploration
 • Graphical insights using bar, line, and pie charts
 • Excel report generation with structured sheets and charts
 
-Setup & Run
+Setup & Run:
 
 1. Create virtual environment
    python -m venv venv
@@ -32,6 +32,6 @@ Setup & Run
 4. Run the application
    python main.py
 
-Tech Stack
+Tech Stack:
 Python, Pandas, Matplotlib, Tkinter, OpenPyXL
 
