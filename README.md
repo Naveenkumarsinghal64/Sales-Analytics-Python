@@ -1,57 +1,37 @@
-# 📊 Sales Data Analysis — FY 2024
+Sales Data Analysis — FY 2024
 
-A complete Sales Data Analysis desktop application with a dark-themed GUI, interactive charts, filters, and Excel export.
+This project is a desktop-based sales analytics application built using Python.
+It helps in analyzing business performance using interactive charts, filters, and automated reports.
 
-## 📁 Project Structure
-
-```
+Project Structure
 sales-project/
-│
-├── main.py           ← Run this! Full Tkinter GUI with charts
-├── data_loader.py    ← Data loading & all analysis functions
-├── exporter.py       ← Excel report export with charts
-├── sales_data.xlsx   ← Source data (480 transactions)
-├── requirements.txt  ← Python dependencies
-└── README.md
-```
+├── main.py → Main GUI application
+├── data_loader.py → Data processing and analysis logic
+├── exporter.py → Excel report generation
+├── sales_data.xlsx → Dataset (480 records)
+├── requirements.txt → Required libraries
 
-## ✨ Features
+Features
+• Interactive dashboard with key business KPIs (Revenue, Profit, Margin)
+• Multiple views: Monthly, Product-wise, Region-wise, Sales Rep analysis
+• Dynamic filtering system for better data exploration
+• Graphical insights using bar, line, and pie charts
+• Excel report generation with structured sheets and charts
 
-- **6 Tabs** — Dashboard, Monthly, Products, Regions, Sales Reps, Raw Data
-- **KPI Cards** — Revenue, Profit, Margin, Orders, Units, Avg Order
-- **Interactive Filters** — Month, Region, Product, Channel, Sales Rep
-- **Charts** — Bar, Line, Pie charts with dark cinema theme
-- **Excel Export** — Full report with 6 sheets + charts
-- **480 transactions** — 10 products, 5 regions, 8 sales reps, 4 channels
+Setup & Run
 
-## 🚀 Setup & Run
+1. Create virtual environment
+   python -m venv venv
 
-```bash
-# 1. Create virtual environment
-python -m venv venv
-venv\Scripts\activate      # Windows
-source venv/bin/activate   # Mac/Linux
+2. Activate environment
+   venv\Scripts\activate
 
-# 2. Install dependencies
-pip install -r requirements.txt
+3. Install dependencies
+   pip install -r requirements.txt
 
-# 3. Run
-python main.py
-```
+4. Run the application
+   python main.py
 
-## 🧭 How to Use
+Tech Stack
+Python, Pandas, Matplotlib, Tkinter, OpenPyXL
 
-1. **Dashboard tab** — Overview of all KPIs + charts
-2. **Filters (left sidebar)** — Select Month / Region / Product etc. → Click "Apply Filters"
-3. **Tabs** — Switch between Monthly, Products, Regions, Sales Reps views
-4. **Export Excel** — Click the green button (top right) to save full report
-
-## 🛠 Tech Stack
-
-| Tool | Purpose |
-|------|---------|
-| Python 3.x | Core language |
-| pandas | Data analysis |
-| matplotlib | Charts & graphs |
-| openpyxl | Excel export |
-| tkinter | Desktop GUI (built-in) |
